@@ -1,11 +1,13 @@
-## 📑 Sidebar (侧边栏导航更新)
+## 📄 Page 1: Home (主页)
 
-* **Version: v0.0.1-alpha**
-* **Home** (主页)
-* **Quick Start** (快速上手)
-* **Architecture & Philosophy** (架构与哲学)
-* **Module: Network Layer** (`requests_core`)
-* **Module: Converter** (`provider_converter`)
-* **Module: Mini Tools** (`mini_tools`)
-* **Module: Infrastructure** (`static_lib`)
-* **Development & Stubs** (开发与存根)
+# Welcome to BrainBridge Wiki
+
+> **⚠️ Version Notice**: This documentation applies to **v0.0.1-alpha**.
+> APIs and directory structures are subject to change in future atomic updates.
+
+**BrainBridge** is a self-contained, high-precision LLM runtime environment. It is designed to be dropped into any project folder and run immediately without complex installation procedures.
+
+### 🌟 Core Identity
+* **Portable**: Runs on relative paths. No global `pip` dependencies required for core logic.
+* **Atomic**: Modules are strictly scoped and lightweight (<2kb logic preference).
+* **Linear**: Uses Threading/Blocking I/O to avoid Asyncio contamination.
